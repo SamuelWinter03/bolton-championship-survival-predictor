@@ -1,0 +1,2 @@
+Team,PredictionSeason,PromotionSeason,PromotionMethod,LeagueOnePosition,LeagueOnePoints,LeagueOnePointsPerGame,LeagueOneGoalsFor,LeagueOneGoalsAgainst,LeagueOneGoalDifference,CentralPredictedPoints,MedianSimulatedPoints,Lower80Points,Upper80Points,SurvivalProbability,RelegationProbability,PlayoffProbability,AutomaticPromotionProbability
+Bolton Wanderers,2026/27,2025/26,Play-offs,5,75,1.6304347826086956,70,52,18,54.03030303030303,51.696969696969695,41.263636363636365,69.73030303030303,0.6821999999999999,0.3178,0.0611,0.0314
